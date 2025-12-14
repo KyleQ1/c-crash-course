@@ -1,0 +1,17 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-Wall",
+      "-Wextra",
+      "-std=c++26",
+      "-o",
+      "chapter6",
+      "chapter6.cpp"
+    ],
+    "directory": "/Users/kylequinlan/Workspace/test",
+    "file": "/Users/kylequinlan/Workspace/test/chapter6.cpp",
+    "output": "/Users/kylequinlan/Workspace/test/chapter6"
+  }
+]
